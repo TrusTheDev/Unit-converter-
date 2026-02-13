@@ -202,7 +202,7 @@ fun UnitConverter(innerPadding: PaddingValues){
             }
         }
         Spacer(modifier = Modifier.height(16.dp))
-        Text("$outputValue", style = MaterialTheme.typography.headlineMedium)
+        Text(outputValue, style = MaterialTheme.typography.headlineMedium)
     }
 }
 
