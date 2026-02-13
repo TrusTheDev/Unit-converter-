@@ -98,7 +98,7 @@ fun UnitConverter(innerPadding: PaddingValues){
         Spacer(modifier = Modifier.height(16.dp))
         Row {
             // First dropdown
-            Box(){
+            Box{
                 Button(onClick = {iExpanded = true}) {
                     Text(inputUnit)
                     Icon(Icons.Default.ArrowDropDown, "Arrow Down")
@@ -151,7 +151,7 @@ fun UnitConverter(innerPadding: PaddingValues){
 
             Spacer(modifier = Modifier.width(10.dp))
             //second dropdown
-            Box(){
+            Box{
                 Button(onClick = {oExpanded = true}) {
                     Text(outputUnit)
                     Icon(Icons.Default.ArrowDropDown, "Arrow Down")
