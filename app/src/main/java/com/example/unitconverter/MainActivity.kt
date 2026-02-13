@@ -66,10 +66,11 @@ fun UnitConverter(innerPadding: PaddingValues){
             val result = (inPutValueDouble * conversionFactor.value * 100.0 / oconversionFactor.value).roundToInt() / 100.0
             outputValue = result.toString()
         } else {
-            if(inputValue.isEmpty()){
-                outputValue = outputUnit
+            outputValue = if(inputValue.isEmpty()){
+                outputUnit
             } else {
-                outputValue = inputValue}
+                inputValue
+            }
             }
 
     }
